@@ -1,0 +1,30 @@
+{
+  "slug": "shopee-profitguard-real-time-margin-kit-audi",
+  "name": "Shopee ProfitGuard: Real-Time Margin & Kit Auditor",
+  "platform": "shopee",
+  "niche": "Shopee Open Platform • FinOps & Inventory Reconciliation",
+  "pitch_summary": "Automates the reconciliation of Shopee's 20%+ commission structure against real-time ad ROAS to prevent 'ghost sales' where kit-based inventory costs exceed net payouts. It triggers instant alerts when the margin-per-order drops below the breakeven threshold defined by your specific tax nexus.",
+  "price_display": "R$ 199,90/mês",
+  "actions": [
+    "sync_kit_inventory_deduction",
+    "calculate_net_payout_margin",
+    "audit_ad_roas_breakeven"
+  ],
+  "sample_payload": {
+    "order_id": "240512ABC12345",
+    "kit_sku_id": "KIT-ELECTRONIC-001",
+    "gross_revenue": 250.0,
+    "shopee_commission_rate": 0.14,
+    "frete_gratis_fee": 0.06,
+    "fixed_tax_per_item": 3.0,
+    "ad_spend_allocation": 12.5,
+    "is_kit_component_synced": true
+  },
+  "scopes": [
+    "shop.order.read",
+    "shop.product.read",
+    "shop.product.write",
+    "shop.finance.read"
+  ],
+  "payment_url": "https://buy.stripe.com/6oU3cxeEx4pY9SkgUH9N13B"
+}
